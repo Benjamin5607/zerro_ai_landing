@@ -174,14 +174,16 @@ The landing page references the broader Zerro AI technical direction:
 | Bundling direction | Turbopack |
 | Agent integration | Native JSON function calling, MCP-ready tools |
 | Local model option | Ollama |
-| Hosted model options | Groq, **NVIDIA NIM** (default `deepseek-ai/deepseek-v4-flash-0731`), Gemini, Cerebras, … |
+| Hosted model options | Groq, **NVIDIA NIM** (default `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`), Gemini, Cerebras, … |
 
-### NVIDIA NIM (synced with zero_ai v0.2.10)
+### NVIDIA NIM (synced with zero_ai v0.2.12)
 
 | Item | Value |
 | --- | --- |
-| Default | `deepseek-ai/deepseek-v4-flash-0731` |
-| EOL | `meta/llama-3.3-70b-instruct` → upstream **410 Gone** (Aug 2026) |
+| Default | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` |
+| Fallbacks | `poolside/laguna-xs-2.1` · `qwen/qwen4-35b-a3b` · `nvidia/nemotron-3.5-lightning-30b-a3b` |
+| EOL | `deepseek-ai/deepseek-v4-flash` / `meta/llama-3.3-70b-instruct` → rewrite + live-catalog self-heal |
+| CLI recovery | Fail → diagnose → change strategy → retry within budget; stall on repeated fingerprints |
 | Live smoke (monorepo) | In `zero_ai`: `npm run smoke:nvidia` · `npm run smoke:full` |
 | Competitive roadmap | [P0–P3 Implemented MVP](https://github.com/Benjamin5607/zero_ai/blob/main/docs/COMPETITIVE_ROADMAP.md) |
 | Ops Admin | https://zerroai.space/ops (`ADMIN_TOKEN`) |
