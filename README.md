@@ -176,7 +176,9 @@ The landing page references the broader Zerro AI technical direction:
 | Local model option | Ollama |
 | Hosted model options | Groq, **NVIDIA NIM** (default `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`), Gemini, Cerebras, … |
 
-### NVIDIA NIM (synced with zero_ai v0.2.12)
+### NVIDIA NIM (synced with zero_ai v0.2.13)
+
+Dev Studio opens a work environment first. The API Hub lists tools that run. Workflow opens the sequential pipeline directly. SDK `@zerro_ai/sdk` 0.1.9 shares the app provider key map.
 
 | Item | Value |
 | --- | --- |
