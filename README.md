@@ -46,7 +46,7 @@ The landing page presents Zerro AI as a workspace-level AI command center with:
 | Live command center | <https://zerroai.space> |
 | Landing site | <https://benjamin5607.github.io/zerro_ai_landing/> |
 | **Dev Studio install (Desktop + CLI)** | <https://benjamin5607.github.io/zerro_ai_landing/dev-studio.html> |
-| Windows Desktop Setup (v0.2.11) | <https://github.com/Benjamin5607/zerro_ai_landing/releases/tag/desktop-v0.2.11> |
+| Windows Desktop Setup (v0.2.12) | <https://github.com/Benjamin5607/zerro_ai_landing/releases/tag/desktop-v0.2.12> |
 | Zero DevOps Agent | <https://github.com/Benjamin5607/zero_ai/blob/main/docs/ZERO_DEVOPS_AGENT.md> |
 | Localization (plugin UI) | <https://zerro-localization.vercel.app> |
 | Legal Research (plugin UI) | <https://kr-ai-legal.onrender.com> |
@@ -61,7 +61,7 @@ The landing page presents Zerro AI as a workspace-level AI command center with:
 
 ```text
 Download Setup.zip → extract → double-click Install.cmd
-https://github.com/Benjamin5607/zerro_ai_landing/releases/download/desktop-v0.2.11/Zerro-Dev-Studio-0.2.11-Setup.zip
+https://github.com/Benjamin5607/zerro_ai_landing/releases/download/desktop-v0.2.12/Zerro-Dev-Studio-0.2.12-Setup.zip
 ```
 
 ```powershell
